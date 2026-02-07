@@ -7,7 +7,6 @@
     "mikestead.dotenv",
     "shd101wyy.markdown-preview-enhanced",
     "christian-kohler.path-intellisense",
-
     "huizhou.githd",
     "eamodio.gitlens",
     "arturock.gitstash",
@@ -17,31 +16,24 @@
     "donjayamanne.githistory",
     "donjayamanne.git-extension-pack",
     "felipecaputo.git-project-manager",
-
     "dbaeumer.vscode-eslint",
     "esbenp.prettier-vscode",
     "rvest.vs-code-prettier-eslint",
     "usernamehw.errorlens",
     "formulahendry.auto-close-tag",
     "formulahendry.auto-rename-tag",
-
     "ms-vscode.remote-server",
     "ms-vscode-remote.remote-ssh",
     "ms-vscode-remote.remote-ssh-edit",
     "ms-vscode.remote-explorer",
     "ms-vscode-remote.vscode-remote-extensionpack",
-
     "ms-playwright.playwright",
-
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "jasonnutter.search-node-modules",
-
     "eriklynd.json-tools",
     "quicktype.quicktype",
     "mariusalchimavicius.json-to-ts",
-
     "bmalehorn.print-it",
-
     "digoro.clipboard",
     "pnp.polacode",
     "idanp.smartmulticursor",
